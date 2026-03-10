@@ -102,16 +102,6 @@ npm run build
 # Push dist/ to gh-pages branch
 
 
----
-
-## 📄 License
-
-MIT - Feel free to use and modify!
-
----
-
-<div align="center">
-
 ### Made with ❤️ by Mercy Supreme
 
 ⭐ Star this repo if you love it!
